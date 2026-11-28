@@ -10377,7 +10377,7 @@ Consequence. What followed? She stayed on track, or she did not. The support hel
       <>
         <Brief>
           <p>
-            In 1955, Lee Cronbach and Paul Meehl gave measurement the question of construct validity: does a test measure what it claims to? Two years later, Cronbach and Goldine Gleser worked out the other half, decision utility, which asks whether using a test leaves you better off. Validity theory was built on the first. The second traveled mostly as a name, and when measurement theory reached AI benchmarking, the first half traveled more readily.
+            In 1955, Lee Cronbach and Paul Meehl gave measurement the question of construct validity: does a test measure what it claims to? Two years later, Cronbach and Goldine Gleser worked out the other half, the question this essay calls decision utility: whether using a test leaves you better off. Validity theory was built on the first. The second traveled mostly as a name, and when measurement theory reached AI benchmarking, the first half traveled more readily.
           </p>
           <p>
             That matters because evidence can justify a decision only if what was measured tells you something about what the decision needs to know. A benchmark can say what its score means. Only the organization deploying the model knows the decision it has to make, its base rate, its capacity to act and its costs. Benchmarking can build part of that bridge, and only the organization deploying the model can finish it.
@@ -10414,7 +10414,7 @@ Consequence. What followed? She stayed on track, or she did not. The support hel
           In 1957, Cronbach published <I>Psychological Tests and Personnel Decisions</I> with Goldine Gleser (University of Illinois Press; second edition 1965). Its first chapter is called &ldquo;The Tester and Decision Theory,&rdquo; and the index runs through selection ratio, payoff matrix, cost of testing, cutting score and gain in utility.
         </P>
         <P>
-          That is the other half, decision utility. It asks whether using the measure leaves you better off than not using it, given what you can act on and what each mistake costs.
+          That is the other half, which I will call decision utility. It asks whether using the measure leaves you better off than not using it, given what you can act on and what each mistake costs.
         </P>
         <P>
           Put the 1955 paper on construct validity and the 1957 book on decision utility side by side, and one thing stands out: Cronbach is an author on both. Educational and psychological measurement took construct validity and built its theory of validity on it. The book on decision utility became a specialist reference, used mostly in personnel selection.
@@ -10585,6 +10585,9 @@ Consequence. What followed? She stayed on track, or she did not. The support hel
             <B>The cost ratio at which the claim holds</B>: how much worse a missed case is than a false alarm. If the claim holds across a range of ratios, name the range.
           </NumItem>
         </NumList>
+        <P>
+          <InternalLink slug="every-metric-is-a-claim">Every metric is a claim</InternalLink> asked a metric to carry three fields about the claim it licenses. These three sit on a benchmark result and face the decision it is offered for.
+        </P>
         <P>
           The second field borrows from Taylor and Russell, and the borrowing should be stated. Their selection ratio is the share of applicants an employer hires. In a decision system, the matching limit is capacity: of the cases the system flags, how many can someone act on, such as the two hundred students advisers can call. Reading the selection ratio as action capacity is my extension, not theirs. Their arithmetic also does not carry over unchanged. A hire works out or does not depending on who was hired, while a call keeps a student only if the call itself helps, and cases in a queue arrive over time rather than as one pool. A psychometrician is entitled to hold me to that difference.
         </P>
