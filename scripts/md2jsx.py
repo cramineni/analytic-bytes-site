@@ -232,8 +232,15 @@ def tail_from_md(md_path, registry_titles):
             ln = ln.strip()
             if not ln:
                 continue
-            m = re.match(r'<(?:Internal|Artifact)Link slug="([^"]+)">.*?</(?:Internal|Artifact)Link>'
-                         r'\s*[—–-]\s*(.+)$', ln, re.S)
+            # TWO MARKDOWN FORMS, both live in the corpus. Newer pieces write
+            # the JSX tag; older ones write a markdown bullet with the title in
+            # italics and the slug in the href. Handling only the first raised
+            # on every pre-2026-11 piece.
+            ln = re.sub(r'^[-*+]\s+', '', ln)
+            m = (re.match(r'<(?:Internal|Artifact)Link slug="([^"]+)">.*?</(?:Internal|Artifact)Link>'
+                          r'\s*[\u2014\u2013-]\s*(.+)$', ln, re.S)
+                 or re.match(r'\[[^\]]+\]\(/library/(?:artifacts/)?([a-z0-9-]+)\)'
+                             r'\s*[\u2014\u2013-]\s*(.+)$', ln, re.S))
             if not m:
                 raise ValueError('unparsed SeeAlso line: %r' % ln[:80])
             slug, gloss = m.group(1), m.group(2).strip()

@@ -9921,7 +9921,7 @@ export const ESSAYS: Essay[] = [
             Founders often name the result themselves: they keep meeting questions in buyer conversations that the platform was not built to answer. When a buyer asks for evidence, a team like this adapts its story to the platform it already has. The story holds until the team tries to enter a market, win share in a crowded one, or extend to a new use. At that point the claims have no evidence behind them. Evidence for the claims can still be built from the next pilot onward. Evidence about what already happened cannot, if nothing kept the record at the time.
           </p>
           <p>
-            This note is for founders deciding when measurement work starts. It closes with what to write down and what to record before the first pilot, and a rule for which validation work has to come first.
+            This essay is for founders deciding when measurement work starts. It closes with what to write down and what to record before the first pilot, and a rule for which validation work has to come first.
           </p>
         </Brief>
         <P>
@@ -9931,10 +9931,10 @@ export const ESSAYS: Essay[] = [
           The questions I ask are the ones a testing program asks before it lets a score be used: what decision an output feeds, for whom it was checked, and what happens when it is wrong. Often the founders raise these questions before I do, and say they have been coming across them. That is the pain point they name, and it is a real one. They learn the questions when they sit down for buyer conversations: a pilot partner&rsquo;s review, a procurement form, a clinical lead asking how the product was checked. By then the platform is built. The buyer&rsquo;s side of the same conversation is in <InternalLink slug="partnership-is-a-handoff">Partnership is a handoff</InternalLink>, where the buyer&rsquo;s team ends up absorbing what the vendor could not supply.
         </P>
         <P>
-          I come to that conversation from the measurement side, and from a change in my own work. At ETS, a validation study started from a clean dataset: a defined sample, scored responses, documented variables. In the health and education settings I moved into afterward, nobody handed me that dataset. Before any validation study could begin, I had to learn the platform and the systems behind it, and work out how to assemble data accurate and complete enough for the question being asked. That reconstruction was often slow and hard, and it came before the study, not in place of it. In my design work since, what a buyer asks for has usually traced back to a place in the build where something was not captured, logged or built in.
+          I come to that conversation from the measurement side, and from a change in my own work. At ETS, a validation study started from a clean dataset: a defined sample, scored responses, documented variables. In the health and education settings I moved into afterward, nobody handed me that dataset. Before any validation study could begin, I had to learn the platform and the systems behind it, and work out how to assemble data accurate and complete enough for the question being asked. That reconstruction was often slow and hard, and it came before the study, not in place of it. Some of those settings ran their programs on traditional monitoring and evaluation: a theory of change, surveys and administrative records. There my work was to build the data infrastructure underneath, so that the programs could adapt and scale faster. The same question came with it: what the infrastructure recorded decided what the program could later show. In my design work since, what a buyer asks for has usually traced back to a place in the build where something was not captured, logged or built in.
         </P>
         <P>
-          These teams need an engineer first, and they say so. That is reasonable, since nothing can be tested before it exists. What they rarely have is someone whose work is to decide, during the build, what the platform should record. By measurement work I mean deciding what each output claims about a person, what record would show that the claim holds, and checking that it does. Product analytics, which counts what users did, is a different job. This note is about products whose output is a claim about a person: a score, a flag, a recommendation. Where the product makes no such claim, most of it does not apply. J-PAL draws the same line for AI programs: engagement, monitoring and technical-performance data are useful, but &ldquo;these signals alone cannot show whether an intervention improves outcomes in the real world&rdquo; (<a href="https://www.povertyactionlab.org/ai-evidence-playbook" target="_blank" rel="noopener" className="text-accent hover:text-accent-2 no-underline border-b border-line-2 hover:border-accent pb-px">J-PAL, <I>AI Evidence Playbook</I>, 2026</a>).
+          These teams need an engineer first, and they say so. That is reasonable, since nothing can be tested before it exists. What they rarely have is someone whose work is to decide, during the build, what the platform should record. By measurement work I mean deciding what each output claims about a person, what record would show that the claim holds, and checking that it does. Product analytics, which counts what users did, is a different job. This essay is about products whose output is a claim about a person: a score, a flag, a recommendation. Where the product makes no such claim, most of it does not apply. J-PAL draws the same line for AI programs: engagement, monitoring and technical-performance data are useful, but &ldquo;these signals alone cannot show whether an intervention improves outcomes in the real world&rdquo; (<a href="https://www.povertyactionlab.org/ai-evidence-playbook" target="_blank" rel="noopener" className="text-accent hover:text-accent-2 no-underline border-b border-line-2 hover:border-accent pb-px">J-PAL, <I>AI Evidence Playbook</I>, 2026</a>).
         </P>
         <H2>Who drives the build</H2>
         <P>
@@ -10112,17 +10112,17 @@ export const ESSAYS: Essay[] = [
           <SeeAlsoItem
             slug="validity-layer-beneath-responsible-ai"
             title="Validity is the layer beneath responsible AI."
-            gloss="the calibration argument this note applies to a team’s build order: stakes decide which validation work has to come first."
+            gloss="The calibration argument this essay applies to a team’s build order: stakes decide which validation work has to come first."
           />
           <SeeAlsoItem
             slug="partnership-is-a-handoff"
             title="Partnership is a handoff."
-            gloss="the buyer’s side of the same gap: what the buyer’s team absorbs when the vendor cannot supply it."
+            gloss="The buyer’s side of the same gap: what the buyer’s team absorbs when the vendor cannot supply it."
           />
           <SeeAlsoItem
             slug="the-delta-nobody-budgeted"
             title="The delta nobody budgeted."
-            gloss="why a one-off study goes stale as the product and its users change."
+            gloss="Why a one-off study goes stale as the product and its users change."
           />
         </SeeAlso>
         <MetaNote>
