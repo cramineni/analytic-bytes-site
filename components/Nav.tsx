@@ -40,7 +40,9 @@ export default function Nav() {
             <a
               key={l.href}
               href={l.href}
-              className="hidden md:inline text-ink-2 hover:text-ink text-[14.5px] font-medium transition-colors"
+              // Teal underline grows in from the left on hover and on keyboard
+              // focus. Drawn with ::after so it adds no height to the bar.
+              className="hidden md:inline relative text-ink-2 hover:text-ink focus-visible:text-ink text-[14.5px] font-medium transition-colors after:absolute after:left-0 after:-bottom-1.5 after:h-[2px] after:w-full after:rounded-full after:bg-accent after:origin-left after:scale-x-0 after:transition-transform after:duration-200 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
             >
               {l.label}
             </a>
