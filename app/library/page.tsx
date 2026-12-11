@@ -77,7 +77,38 @@ export default function LibraryPage() {
       <main>
         {/* HEADER */}
         <section className="pt-20 pb-12 sm:pt-24 sm:pb-16">
-          <div className="max-w-page mx-auto px-5 sm:px-8">
+          <div className="max-w-page mx-auto px-5 sm:px-8 relative">
+            {/* The decision chain, drawn without words, in the empty right
+                half of the header: five links across, consequence below the
+                last, and the teal return leg back to the start. Decorative
+                only (aria-hidden). Shown from xl up, where the 600px text
+                column leaves room; below that the text fills the width. */}
+            <svg
+              aria-hidden="true"
+              className="hidden xl:block absolute right-8 top-[210px] pointer-events-none"
+              width="470"
+              height="240"
+              viewBox="0 0 470 240"
+            >
+              <line x1="20" y1="60" x2="445" y2="60" stroke="#0F2A4A" strokeWidth="1.2" opacity="0.28" />
+              <path d="M445 66 Q445 120 400 140" fill="none" stroke="#0F2A4A" strokeWidth="1.2" opacity="0.28" />
+              <g fill="#0F2A4A" opacity="0.5">
+                <rect x="14" y="54" width="12" height="12" />
+                <rect x="120" y="54" width="12" height="12" />
+                <rect x="226" y="54" width="12" height="12" />
+                <rect x="332" y="54" width="12" height="12" />
+                <rect x="439" y="54" width="12" height="12" />
+                <rect x="392" y="136" width="12" height="12" />
+              </g>
+              <path
+                d="M392 146 C 300 225, 110 225, 20 74"
+                fill="none"
+                stroke="#0EA5E9"
+                strokeWidth="1.4"
+                strokeDasharray="5 6"
+                opacity="0.85"
+              />
+            </svg>
             <Reveal>
               <div className="font-mono text-[12px] text-ink-3">
                 <span className="text-accent">●</span>&nbsp;&nbsp;Library
