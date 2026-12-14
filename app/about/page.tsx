@@ -27,7 +27,7 @@ const HIGHLIGHTS: { label: string; value: string }[] = [
   {
     label: "Background",
     value:
-      "PhD, Education (University of Delaware; dissertation in educational measurement) ·Seven years of AI-evaluation research at ETS · Operational data practice across education and mental health organizations · Stanford Executive Education in AI-Driven Leadership · MIT Sloan Executive Education in Implementing Agentic AI",
+      "PhD, Education (specialization: Research, Methodology & Evaluation; dissertation in educational measurement), University of Delaware · Seven years of AI-evaluation research at ETS · Operational data practice across education and mental health organizations · Stanford Executive Education in AI-Driven Leadership · MIT Sloan Executive Education in Implementing Agentic AI",
   },
 ];
 
