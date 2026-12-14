@@ -29,6 +29,14 @@ const HIGHLIGHTS: { label: string; value: string }[] = [
     value:
       "PhD, Education (specialization: Research, Methodology & Evaluation; dissertation in educational measurement), University of Delaware · Seven years of AI-evaluation research at ETS · Operational data practice across education and mental health organizations · Stanford Executive Education in AI-Driven Leadership · MIT Sloan Executive Education in Implementing Agentic AI",
   },
+  {
+    // Wording follows the career-facts rules: Hanson shared and tied to
+    // automated scoring (not fairness); Ham for co-authored research on
+    // rater effects (not sequence effects).
+    label: "Recognition",
+    value:
+      "NCME Bradley Hanson Award (2015, shared with Brent Bridgeman and Paul Deane) for innovation in automated scoring · AAMC Thomas Hale Ham Award (2009) for co-authored research on rater effects in clinical skills assessment · Sixteen peer-reviewed publications",
+  },
 ];
 
 // =====================================================================
