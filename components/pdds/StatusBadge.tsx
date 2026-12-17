@@ -9,6 +9,8 @@ const CLASS: Record<string, string> = {
   // the pipeline settled on "Average moved, not the gap" 2026-07-09.
   "Average moved, not the gap": "bg-[#FFF3E0] text-[#7A4F00] border-[#F0D090]",
   "Average moved, gap didn't": "bg-[#FFF3E0] text-[#7A4F00] border-[#F0D090]",
+  // v6.1 wording (2026-12-17): same story, same amber.
+  "Average moved, gap persists": "bg-[#FFF3E0] text-[#7A4F00] border-[#F0D090]",
   "The data is the decision": "bg-[#E5F1F9] text-[#0F2A4A] border-[#B8D4E8]",
   // Slate — the data is decision-grade but access is governance-limited.
   // A distinct story from moved / didn't-move / data-is-the-decision.
