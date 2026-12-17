@@ -23,6 +23,14 @@ export default function PanelChart({ panel }: { panel: Panel }) {
   const isSUMY = groups.length === 1 && periods.length >= 3;
   if (isSUMY) return <SUMYChart panel={panel} periods={periods} style={style} />;
 
+  // MUMY layout (added with PDDS v7: school meals, Minnesota SLEDS): two or
+  // more groups over four or more years. The default layout colours by
+  // period, which past three periods turns into a rainbow legend of years
+  // under each group. Here years run down the Y-axis and colour follows the
+  // group, so the eye compares the groups year by year.
+  const isMUMY = groups.length >= 2 && periods.length >= 4;
+  if (isMUMY) return <MUMYChart panel={panel} periods={periods} style={style} />;
+
   // Build rows: [{ group, "2023": v, "2024": v }]
   const rows = groups.map((g) => {
     const row: Record<string, string | number | null> = { group: g };
@@ -492,6 +500,163 @@ function SUMYChart({
           {formatAxis(t, panel.unit)}
         </text>
       ))}
+    </svg>
+  );
+}
+
+// MUMY (multi-unit multi-year) layout: one row per year, one thin bar per
+// group inside it, coloured by group, with a group legend underneath. A
+// missing or held cell prints a short italic reason in place of its bar.
+function MUMYChart({
+  panel,
+  periods,
+  style,
+}: {
+  panel: Panel;
+  periods: string[];
+  style: ReturnType<typeof panelStyle>;
+}) {
+  // Group order: as listed in the latest period, then any seen only earlier.
+  const groups: string[] = [];
+  for (const p of [...periods].reverse())
+    for (const b of panel.series[p]) if (!groups.includes(b.group)) groups.push(b.group);
+
+  const width = 720;
+  const labelW = 80;
+  const rightPad = 84;
+  const barH = 11;
+  const barGap = 3;
+  const rowGap = 12;
+  const rowH = groups.length * barH + (groups.length - 1) * barGap + rowGap;
+  const topPad = 10;
+  const bottomPad = 58; // ticks + group legend
+  const height = topPad + rowH * periods.length + bottomPad;
+
+  const presentVals = periods
+    .flatMap((p) => panel.series[p].map((b) => b.value))
+    .filter((v): v is number => typeof v === "number");
+  const niceMax = niceCeil(presentVals.length > 0 ? Math.max(...presentVals) : 1);
+  const xStart = labelW;
+  const xEnd = width - rightPad;
+  const scale = (v: number) => xStart + (v / niceMax) * (xEnd - xStart);
+  // Four ticks unless that lands on fractions (50 / 4 = 12.5); then five.
+  const tickCount = niceMax % 4 === 0 ? 4 : 5;
+  const ticks = Array.from({ length: tickCount + 1 }, (_, i) =>
+    Math.round((niceMax * i) / tickCount)
+  );
+  const font = "Inter,Helvetica,Arial,sans-serif";
+  const color = (gi: number) => style.seriesColors[gi] ?? style.base;
+  const reason = (state?: string | null) =>
+    state === "suppressed" ? "Held (see note)" : "Not reported";
+
+  return (
+    <svg
+      viewBox={`0 0 ${width} ${height}`}
+      className="w-full h-auto"
+      role="img"
+      aria-label={`${panel.metric} by year for ${groups.join(" and ")}`}
+    >
+      {ticks.map((t) => (
+        <line
+          key={`grid-${t}`}
+          x1={scale(t)}
+          x2={scale(t)}
+          y1={topPad}
+          y2={height - bottomPad}
+          stroke="#E2E8F0"
+          strokeWidth={1}
+          strokeDasharray={t === 0 ? "" : "2 3"}
+        />
+      ))}
+
+      {periods.map((p, i) => {
+        const rowY = topPad + i * rowH;
+        const blockH = rowH - rowGap;
+        return (
+          <g key={p}>
+            <text
+              x={labelW - 10}
+              y={rowY + blockH / 2}
+              dominantBaseline="middle"
+              textAnchor="end"
+              fontSize={12.5}
+              fill="#475569"
+              fontFamily={font}
+            >
+              {p}
+            </text>
+            {groups.map((g, gi) => {
+              const bar = panel.series[p].find((b) => b.group === g);
+              const y = rowY + gi * (barH + barGap);
+              const cy = y + barH / 2;
+              if (typeof bar?.value === "number") {
+                return (
+                  <g key={g}>
+                    <rect
+                      x={xStart}
+                      y={y}
+                      width={Math.max(1, scale(bar.value) - xStart)}
+                      height={barH}
+                      fill={color(gi)}
+                      rx={2}
+                    />
+                    <text
+                      x={scale(bar.value) + 6}
+                      y={cy}
+                      dominantBaseline="middle"
+                      fontSize={10.5}
+                      fill="#0F2A4A"
+                      fontFamily={font}
+                      fontWeight={500}
+                    >
+                      {formatFull(bar.value, panel.unit)}
+                    </text>
+                  </g>
+                );
+              }
+              return (
+                <text
+                  key={g}
+                  x={xStart + 4}
+                  y={cy}
+                  dominantBaseline="middle"
+                  fontSize={10.5}
+                  fontStyle="italic"
+                  fill="#94A3B8"
+                  fontFamily={font}
+                >
+                  {reason(bar?.cell_state)}
+                </text>
+              );
+            })}
+          </g>
+        );
+      })}
+
+      {ticks.map((t) => (
+        <text
+          key={`tick-${t}`}
+          x={scale(t)}
+          y={height - bottomPad + 16}
+          textAnchor="middle"
+          fontSize={11}
+          fill="#94A3B8"
+          fontFamily={font}
+        >
+          {formatAxis(t, panel.unit)}
+        </text>
+      ))}
+
+      <g transform={`translate(${xStart}, ${height - 18})`}>
+        {groups.map((g, gi) => (
+          <g key={g} transform={`translate(${gi * 250}, 0)`}>
+            <rect x={0} y={-9} width={10} height={10} rx={2} fill={color(gi)} />
+            <text x={16} y={0} fontSize={11.5} fill="#475569" fontFamily={font}>
+              {g}
+            </text>
+          </g>
+        ))}
+      </g>
     </svg>
   );
 }

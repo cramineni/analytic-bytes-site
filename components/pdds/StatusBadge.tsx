@@ -14,6 +14,9 @@ const CLASS: Record<string, string> = {
   // A distinct story from moved / didn't-move / data-is-the-decision.
   "Built to decide, access-limited":
     "bg-[#EEEEF3] text-[#3D4A66] border-[#CACEDA]",
+  // Neutral grey: the lever is too recent for the data to show anything
+  // either way. Amber would imply partial movement, which isn't the claim.
+  "Too early to read": "bg-[#F1F3F6] text-[#475569] border-[#D5DBE3]",
 };
 
 export default function StatusBadge({ label }: { label: string }) {

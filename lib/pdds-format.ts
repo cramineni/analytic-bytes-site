@@ -108,6 +108,23 @@ const STYLES: Record<string, PanelStyle> = {
     seriesColors: ["#B4C0CC", "#0F2A4A"],
     highlight: [],
   },
+  // Extension track, v7. Two groups tracked over many years, drawn by the
+  // multi-unit multi-year layout: colour follows the GROUP, not the year,
+  // in the order the groups appear in the latest period.
+  // NJ school meals: eligible (navy) vs receiving lunch (muted slate).
+  meals: {
+    base: "#0F2A4A",
+    accent: "#0EA5E9",
+    seriesColors: ["#0F2A4A", "#8A9BAE"],
+    highlight: [],
+  },
+  // Minnesota SLEDS: enrolled in Minnesota (navy) vs outside (muted slate).
+  sleds: {
+    base: "#0F2A4A",
+    accent: "#0EA5E9",
+    seriesColors: ["#0F2A4A", "#8A9BAE"],
+    highlight: [],
+  },
 };
 
 export function panelStyle(id: string): PanelStyle {
@@ -159,6 +176,16 @@ export const PANEL_META: Record<string, { title: string; subtitle: string }> = {
     subtitle:
       "Share of children ages 6–17 meeting all three flourishing items, 2023 (National Survey of Children's Health, HRSA MCHB)",
   },
+  meals: {
+    title: "New Jersey free and reduced-price school meals",
+    subtitle:
+      "Students eligible (NJDOE) and students receiving lunch (NJDA), October counts, {years}; the two agencies count differently",
+  },
+  sleds: {
+    title: "Minnesota graduates enrolling in college the fall after high school",
+    subtitle:
+      "Share of Minnesota public high-school graduates, by where they enrolled, classes of {years} (SLEDS, Minnesota Office of Higher Education)",
+  },
   yrbss: {
     title: "Adolescent mental-health indicators",
     subtitle:
@@ -193,6 +220,8 @@ export function panelMeta(id: string, periods?: string[]) {
 // Compact axis label.
 export function formatAxis(v: number, unit: string): string {
   if (unit === "usd") return "$" + Math.round(v / 1000) + "k";
+  if (unit === "count")
+    return v >= 1e6 ? +(v / 1e6).toFixed(1) + "M" : v >= 1000 ? Math.round(v / 1000) + "k" : String(v);
   if (unit === "percent") return v + "%";
   return String(v);
 }
@@ -200,6 +229,7 @@ export function formatAxis(v: number, unit: string): string {
 // Full tooltip / inline value.
 export function formatFull(v: number, unit: string): string {
   if (unit === "usd") return "$" + v.toLocaleString();
+  if (unit === "count") return v.toLocaleString("en-US");
   if (unit === "per_100k" || unit === "per_100k_births") return v + " per 100k";
   if (unit === "scale_score") return v + " pts";
   if (unit === "percent") return v + "%";

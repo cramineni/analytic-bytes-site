@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:02:06",
+  "generated_at": "2026-12-17T23:04:18",
   "track": "extension",
   "round": "anchor-only",
   "note": "Extension track: messy survey and heterogeneous administrative panels. FIELD_NOTE_gates_for_messy_data.md documents how the governance gates were revised to admit these panels without weakening what the gates require. Every panel declares a data_class (survey | administrative) and a lever_type (point | continuous), which together decide which gates apply to it.",
@@ -90,6 +90,174 @@
       }
     },
     {
+      "panel_id": "meals",
+      "metric": "school_meals_free_reduced_count",
+      "unit": "count",
+      "series": {
+        "2015": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 516199.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 406996.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2016": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 516704.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 402944.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2017": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 519124.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 401697.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2018": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 518565.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 399308.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2019": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 513070.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 392143.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2020": [
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 395774.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": null,
+            "cell_state": "missing",
+            "note": "No 2019-20 eligibility count in the KIDS COUNT table."
+          }
+        ],
+        "2023": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 534260.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 342209.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2024": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 586900.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 370831.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2025": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 631972.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": null,
+            "cell_state": "suppressed",
+            "note": "Held: the published 2024-25 figure (401,697) exactly equals the 2016-17 figure; suspected entry error, pending confirmation from the data provider. First school year under the 224% FPL limit."
+          }
+        ],
+        "2026": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": 675798.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": 428936.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2021": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": null,
+            "cell_state": "missing",
+            "note": "Not reported: meal service changed during remote operation, and federal legislation made meals free for all students regardless of income."
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": null,
+            "cell_state": "missing",
+            "note": "Not reported: meal service changed during remote operation, and federal legislation made meals free for all students regardless of income."
+          }
+        ],
+        "2022": [
+          {
+            "group": "Eligible (NJDOE count)",
+            "value": null,
+            "cell_state": "missing",
+            "note": "Not reported: meal service changed during remote operation, and federal legislation made meals free for all students regardless of income."
+          },
+          {
+            "group": "Receiving lunch (NJDA count)",
+            "value": null,
+            "cell_state": "missing",
+            "note": "Not reported: meal service changed during remote operation, and federal legislation made meals free for all students regardless of income."
+          }
+        ]
+      },
+      "lever": {
+        "panel_id": "meals",
+        "lever": "NJ free school meals eligibility expansion: up to 224% of the federal poverty level (P.L.2023, c.336; school year 2024-25), after up to 199% (P.L.2022, c.104; effective Sept 1, 2023)",
+        "status_badge": "Too early to read",
+        "movement_note": "New Jersey counts students eligible for free or reduced-price school meals and students receiving free or reduced-price lunch, both in October, but the two counts come from different agencies: eligibility from the Department of Education and receipt from the Department of Agriculture. Eligibility rose from 513,070 in 2019 to 675,798 in 2026, with each year marking the spring of its school year. Over the same period the state raised its income limit for free meals to 199 percent of the federal poverty level from fall 2023 and to 224 percent from fall 2024. Receipt rose more slowly, from 342,209 in 2023 to 428,936 in 2026. Dividing one count by the other gives about 76 to 79 percent before the pandemic and about 63 to 64 percent since. The drop to about 64 percent appears in 2023, before either state expansion took effect, so it cannot come from newly eligible families; it could reflect changes after pandemic universal meals ended, schools that serve free meals to every student changing who is counted, or differences in how the two agencies count. The data cannot separate these, and the source tables advise against comparing years because eligibility changed. The published receipt figure for 2025 is 401,697, exactly the figure for 2017, so this panel holds it blank as a suspected entry error until the source confirms it. That is also the first school year under the 224 percent limit. No figures exist for 2021 and 2022, when meals were distributed differently during remote operation and federal law made them free for all students. The source calls the receipt count participation data but does not say whether it means students approved for meals or students who eat them. Decision: the Departments of Agriculture and Education should publish both counts under a shared definition and confirm the 2025 figure before anyone reads the post-expansion years as evidence that the expansion did or did not reach students.",
+        "source_url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/336_.HTM",
+        "data_class": "administrative",
+        "lever_type": "point-in-time"
+      },
+      "data_class": "administrative",
+      "lever_type": "point-in-time"
+    },
+    {
       "panel_id": "nsch",
       "metric": "flourishing_meets_all_3",
       "unit": "percent",
@@ -162,6 +330,120 @@
       },
       "data_class": "survey",
       "lever_type": "continuous"
+    },
+    {
+      "panel_id": "sleds",
+      "metric": "college_enrollment_immediate_fall",
+      "unit": "percent",
+      "series": {
+        "2017": [
+          {
+            "group": "In Minnesota",
+            "value": 48.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 20.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2018": [
+          {
+            "group": "In Minnesota",
+            "value": 48.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 20.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2019": [
+          {
+            "group": "In Minnesota",
+            "value": 47.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 19.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2020": [
+          {
+            "group": "In Minnesota",
+            "value": 44.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 19.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2021": [
+          {
+            "group": "In Minnesota",
+            "value": 41.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 21.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2022": [
+          {
+            "group": "In Minnesota",
+            "value": 41.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 20.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2023": [
+          {
+            "group": "In Minnesota",
+            "value": 42.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 20.0,
+            "provenance": "record-derived"
+          }
+        ],
+        "2024": [
+          {
+            "group": "In Minnesota",
+            "value": 42.0,
+            "provenance": "record-derived"
+          },
+          {
+            "group": "Outside Minnesota",
+            "value": 19.0,
+            "provenance": "record-derived"
+          }
+        ]
+      },
+      "lever": {
+        "panel_id": "sleds",
+        "lever": "North Star Promise: last-dollar base tuition and mandatory fees at Minnesota public and tribal colleges, family income below $80,000 (first awards fall 2024)",
+        "status_badge": "Too early to read",
+        "movement_note": "Among Minnesota public high school graduates, the share who enrolled in a Minnesota college in the fall right after graduation fell from 47 percent for the class of 2019 to 41 percent for the classes of 2021 and 2022, then held at 42 percent for 2023 and 2024. The share enrolling outside Minnesota stayed between 19 and 21 percent in every year shown. The lever, the North Star Promise, began in fall 2024 and covers base tuition and mandatory fees at Minnesota public and tribal colleges for residents with family income below $80,000, after scholarships, grants and other gift aid are applied. The class of 2024 is the first graduating class whose fall-after-graduation enrollment it could affect, and its in-state rate matched 2023 at 42 percent, with 26,814 graduates enrolling in Minnesota against 26,008 a year earlier. Of those 26,814, SLEDS counts 5,769 at private colleges in Minnesota, which the program does not cover. One cohort cannot show the program's effect, because the statewide rate also mixes families above and below the income limit and students whose other aid already covered tuition. This panel uses only fall enrollment right after graduation. SLEDS also reports later enrollment, and its share of graduates who did not enroll rises from 23 percent for 2019 to 33 percent for 2024. The later-enrollment categories are smaller for the 2023 and 2024 classes, which is what you would expect if recent classes have not yet had time to enroll late; SLEDS does not publish a note on this. The report does not name its record sources, but earlier Office of Higher Education documentation describes out-of-state enrollment as coming from National Student Clearinghouse matching, so the two bars may rest on different record sources. Decision: the Office of Higher Education should track public and tribal college enrollment for income-eligible graduates across the 2024 and later classes before reading the statewide rate as evidence that the North Star Promise is or is not working.",
+        "source_url": "https://www.ohe.state.mn.us/northstarpromise",
+        "data_class": "administrative",
+        "lever_type": "point-in-time"
+      },
+      "data_class": "administrative",
+      "lever_type": "point-in-time"
     },
     {
       "panel_id": "yrbss",
@@ -268,6 +550,38 @@
       "release_date": "2024-10-08"
     },
     {
+      "source_id": "kidscount_nj_2108",
+      "title": "Children receiving free/reduced price school lunch (New Jersey)",
+      "publisher": "KIDS COUNT Data Center (Annie E. Casey Foundation); provider Advocates for Children of New Jersey; source NJ Department of Agriculture",
+      "url": "https://datacenter.aecf.org/data/tables/2108",
+      "table_ref": "Table 2108, state total, October counts, school years 2014-15 to 2025-26; read 2026-12-17. 2024-25 value equals 2016-17 (401,697): held. Advises against year-to-year comparison.",
+      "release_date": "2026-09-01"
+    },
+    {
+      "source_id": "kidscount_nj_6266",
+      "title": "Children eligible for free/reduced price school meals (New Jersey)",
+      "publisher": "KIDS COUNT Data Center (Annie E. Casey Foundation); provider Advocates for Children of New Jersey; source NJ Department of Education October enrollment counts",
+      "url": "https://datacenter.aecf.org/data/tables/6266",
+      "table_ref": "Table 6266, state total, school years 2014-15 to 2025-26; read 2026-12-17. Advises against year-to-year comparison because eligibility changed.",
+      "release_date": "2025-11-01"
+    },
+    {
+      "source_id": "mn_ohe_north_star_promise",
+      "title": "North Star Promise Scholarship Program",
+      "publisher": "Minnesota Office of Higher Education",
+      "url": "https://www.ohe.state.mn.us/northstarpromise",
+      "table_ref": "Begins fall 2024; last-dollar base tuition and mandatory fees after gift aid at Minnesota public colleges and tribal colleges; family AGI below $80,000 (Minn. Stat. 136A.1465)",
+      "release_date": "2024-08-01"
+    },
+    {
+      "source_id": "nj_pl2023_c336",
+      "title": "P.L.2023, c.336: free school meals up to 224% of the federal poverty level",
+      "publisher": "State of New Jersey",
+      "url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/336_.HTM",
+      "table_ref": "Approved Jan 16, 2024; 186-224% FPL from school year 2024-25. Prior step: P.L.2022, c.104, approved Sept 9, 2022, effective Sept 1, 2023 (186-199% FPL).",
+      "release_date": "2024-01-16"
+    },
+    {
       "source_id": "njdoe_attendance_guidance_2025",
       "title": "Reporting Student Attendance and Determining Chronic Absenteeism Rates",
       "publisher": "New Jersey Department of Education",
@@ -306,6 +620,14 @@
       "url": "https://www.osc.ny.gov/press/releases/2024/10/dinapoli-nearly-1-3-students-were-chronically-absent-school",
       "table_ref": "Pandemic's Impact (statewide rates by school year)",
       "release_date": "2024-10-04"
+    },
+    {
+      "source_id": "sleds_college_enrollment_2026",
+      "title": "SLEDS High School Graduates: College Enrollment (statewide, Time Trends)",
+      "publisher": "Minnesota Statewide Longitudinal Education Data System (Office of Higher Education and Department of Education)",
+      "url": "https://sleds.mn.gov/#collegeActivity/",
+      "table_ref": "Percent of HS Graduates Enrolling in College - Fall (In / Outside Minnesota), classes of 2017-2024, all students; Time Trends table (Immediate Fall; Did not enroll 23% for 2019, 33% for 2024). No CSV: values read from the rendered report on 2026-12-17.",
+      "release_date": "2026-12-17"
     },
     {
       "source_id": "titlev_mchb_block_grant",
