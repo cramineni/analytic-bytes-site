@@ -38,6 +38,10 @@ export const ARTIFACTS: Artifact[] = [
     slug: "the-decision-chain",
     referencedIn: [
       {
+        slug: "the-decision-chain",
+        title: "The decision chain.",
+      },
+      {
         slug: "four-jobs-one-loop",
         title: "Four jobs, one loop.",
       },

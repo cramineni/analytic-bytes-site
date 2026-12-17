@@ -149,8 +149,19 @@ def convert(md_path, brief_jsx, tail_jsx):
                 # paragraph. Keep the sentence, flatten the link to its text,
                 # the same treatment table cells get.
                 if nxt.startswith('*') and nxt.endswith('*'):
-                    cap = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', nxt.strip('*').strip())
+                    raw = nxt.strip('*').strip()
                     k += 1
+                    # A caption that links to another LIBRARY page (an essay or
+                    # an artifact) keeps the link: Figure accepts JSX for the
+                    # caption, and the artifact's "referenced in" reverse index
+                    # depends on that ArtifactLink existing. External links are
+                    # still flattened to text, as before.
+                    if re.search(r'\]\(/library/', raw):
+                        raw = re.sub(r'\[([^\]]+)\]\((?!/library/)[^)]+\)', r'\1', raw)
+                        out.append('\n        <Figure\n          src="%s"\n          alt="%s"\n          caption={<>%s</>}\n        />'
+                                   % (src, smart(alt), inline(raw)))
+                        continue
+                    cap = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', raw)
             out.append('\n        <Figure\n          src="%s"\n          alt="%s"\n          caption="%s"\n        />'
                        % (src, smart(alt), smart(cap)))
             continue
