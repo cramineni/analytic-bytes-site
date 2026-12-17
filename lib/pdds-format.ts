@@ -39,10 +39,12 @@ const STYLES: Record<string, PanelStyle> = {
     seriesColors: ["#B4C0CC", "#0F2A4A"],
     highlight: [],
   },
+  // Three periods since the v6 refresh (2022, 2023, 2024): two muted steps
+  // for the earlier years, navy for the latest, so each year reads apart.
   maternal: {
     base: "#0F2A4A",
     accent: "#0EA5E9",
-    seriesColors: ["#B4C0CC", "#0F2A4A"],
+    seriesColors: ["#CBD3DC", "#7F92A6", "#0F2A4A"],
     highlight: [],
   },
   // Single-period: navy across, no highlights.
@@ -68,14 +70,14 @@ const STYLES: Record<string, PanelStyle> = {
     seriesColors: ["#B4C0CC", "#0F2A4A"],
     highlight: [],
   },
-  // Extension track — NJ chronic absenteeism. Six periods (2019–2024) with
+  // Extension track — NJ chronic absenteeism. Seven periods (2019–2025) with
   // two missing (2020, 2021 held blank as series break, not interpolated).
   // Muted grey for pre-pandemic + missing-cell periods, navy for the
-  // 2022–2024 in-scope years the corrective-action trigger reads against.
+  // 2022–2025 in-scope years the corrective-action trigger reads against.
   absenteeism: {
     base: "#0F2A4A",
     accent: "#0EA5E9",
-    seriesColors: ["#B4C0CC", "#B4C0CC", "#B4C0CC", "#0F2A4A", "#0F2A4A", "#0F2A4A"],
+    seriesColors: ["#B4C0CC", "#B4C0CC", "#B4C0CC", "#0F2A4A", "#0F2A4A", "#0F2A4A", "#0F2A4A"],
     highlight: [],
   },
   // Extension track — NSCH flourishing (Panel 07). Single-period, survey data
@@ -130,7 +132,7 @@ export const PANEL_META: Record<string, { title: string; subtitle: string }> = {
   },
   maternal: {
     title: "Maternal mortality rate by race",
-    subtitle: "Deaths per 100,000 live births, 2022 vs 2023",
+    subtitle: "Deaths per 100,000 live births, {years}",
   },
   scorecard: {
     title: "Computer science median earnings by school",
@@ -150,7 +152,7 @@ export const PANEL_META: Record<string, { title: string; subtitle: string }> = {
   absenteeism: {
     title: "New Jersey chronic absenteeism rate",
     subtitle:
-      "Share of students absent 10%+ of enrolled days, 2019–2024 (NJDOE state statistic; 2020–2021 held blank as series break)",
+      "Share of students absent 10%+ of enrolled days, {years} (NJDOE state statistic; 2020–2021 held blank as series break)",
   },
   nsch: {
     title: "Child flourishing by state",

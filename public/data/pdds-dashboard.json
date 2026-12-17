@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-08-04T10:41:19",
+  "generated_at": "2026-12-17T21:02:06",
   "note": "Every panel reads an official statistic at the grain it's reported, attaches a policy lever it bears on, and names the decision that grain can and can't support. Descriptions used to decide, not models used to predict.",
   "headlines": [
     {
       "card_id": "maternal_mortality",
       "label": "Maternal mortality Black-White gap",
-      "value": 3.5,
+      "value": 3.2,
       "unit": "ratio",
-      "period": 2023,
-      "source_url": "https://www.cdc.gov/nchs/data/hestat/maternal-mortality/2023/maternal-mortality-rates-2023.htm"
+      "period": 2024,
+      "source_url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm"
     },
     {
       "card_id": "naep_math_gap",
       "label": "NAEP grade 8 math White-Black gap",
-      "value": 33.0,
+      "value": 34.0,
       "unit": "scale_points",
       "period": 2024,
-      "source_url": "https://nces.ed.gov/programs/digest/"
+      "source_url": "https://nces.ed.gov/nationsreportcard/subject/publications/stt2024/pdf/2024219NP8.pdf"
     },
     {
       "card_id": "overdose_deaths",
@@ -76,19 +76,37 @@
             "group": "Asian",
             "value": 10.7
           }
+        ],
+        "2024": [
+          {
+            "group": "Black",
+            "value": 44.8
+          },
+          {
+            "group": "Asian",
+            "value": 18.1
+          },
+          {
+            "group": "White",
+            "value": 14.2
+          },
+          {
+            "group": "Hispanic",
+            "value": 12.1
+          }
         ]
       },
       "lever": {
         "panel_id": "maternal",
-        "lever": "12-month postpartum Medicaid extension (46 states + DC by Mar 2024)",
+        "lever": "12-month postpartum Medicaid extension (45 states + DC by Mar 2024, per CMS)",
         "status_badge": "Average moved, not the gap",
-        "movement_note": "Maternal mortality rates for 2023 show the Black rate at 50.3 per 100k births, holding near the 50 mark seen in 2022 (49.5), while the White rate fell to 14.5 from 19.0. These are small annual counts (669 deaths in 2023 versus 817 in 2022 nationally), so single-year movement in any group's rate is noisy and may not be statistically significant. The data detected a wider Black-White ratio in 2023 (roughly 3.5-to-1) than in 2022, consistent with the White average moving downward while the Black rate stayed anchored near 50 \u2014 the durable finding is this persistent gap, not the year-to-year tick in either bar. No causal claim is warranted: the pattern is observational, and the data is consistent with, rather than proof of, any driver of the White-rate decline. Notably, the 12-month postpartum Medicaid extension postdates the 2023 outcome window entirely, so it cannot be credited with or blamed for the 2023 figures; it stands as a forward-looking lever aimed at closing the gap, not an explanation of what already happened. Decision: The maternal health program office should treat the Black-White gap as the primary target metric going forward, tracking whether the 12-month postpartum Medicaid extension coincides with narrowing in future years rather than evaluating it against 2023 data.",
+        "movement_note": "Maternal mortality counts deaths during pregnancy or within 42 days after it, per 100,000 live births. Across 2022 to 2024 the Black rate stayed far above the others: 49.5, 50.3 and 44.8, against 19.0, 14.5 and 14.2 for White women. NCHS reports that the White and Hispanic rates fell significantly from 2022 to 2023, while the change in the Black rate was not statistically significant. From 2023 to 2024 NCHS reports no significant change for any group, so the lower Black rate in 2024 is not yet evidence that the gap narrowed. The overall rate fell from 2022 to 2023 and held from 2023 to 2024, while the Black-White gap persisted in every year shown. These are small annual counts: the Asian rate of 18.1 in 2024 rests on 41 deaths. The lever, a 12-month postpartum Medicaid extension, was adopted at different times, with some states beginning through waivers in 2021 and most others from 2022. Continuous Medicaid enrollment during the pandemic already kept postpartum enrollees from losing coverage until that requirement ended in 2023. The extension also adds coverage after day 60, outside the 42-day window this rate counts, so national annual rates cannot show its effect. Decision: CMS and state Medicaid agencies, working with state maternal mortality review committees, should keep the Black-White gap as the monitored target and evaluate the extension on an outcome that covers its window, such as pregnancy-related deaths up to one year, using the staggered state adoption dates.",
         "source_url": "https://www.medicaid.gov/"
       },
       "gap": {
-        "period": 2023,
-        "absolute_gap": 39.599999999999994,
-        "ratio_high_to_low": 4.7
+        "period": 2024,
+        "absolute_gap": 32.699999999999996,
+        "ratio_high_to_low": 3.7
       }
     },
     {
@@ -136,8 +154,8 @@
       "lever": {
         "panel_id": "naep",
         "lever": "ESSER-funded high-dosage tutoring",
-        "status_badge": "Moved where deployed",
-        "movement_note": "Grade 8 math is the panel's clearest warning. Black students sit at 251.0 in 2024 against 252.0 in 2022, and Hispanic students sit at 257.0 against 261.0 in 2022; both moves are within sampling error and neither should be read as a real one-year gain or loss. NAEP scores carry sampling error by design, so single-year shifts of a point or two are not statistically significant on their own. What is real: White students hold at 284.0 across both years while Hispanic students fall from 261.0 to 257.0, meaning the White-Hispanic gap widened rather than closed. The recovery signal in this dataset is concentrated at grade 4, and it coincides with states that mandated high-dosage tutoring: Louisiana was the only state to top its pre-pandemic grade-4 reading mark, and Alabama's grade-4 math score moved from 230 to 236 in that same window. None of this proves the tutoring mandate caused those grade-4 numbers; the design is observational, and the data is consistent with recovery tracking where the lever was actually deployed at dosage, not with any lever working everywhere. Grade 8 shows no such pattern \u2014 it shows a stalled gap, and a widening one for Hispanic students. Decision: state education agencies that have not yet mandated high-dosage tutoring at grade 8 should redirect new funding there first, targeting the widening Hispanic gap before any further grade-4 expansion.",
+        "status_badge": "Ongoing",
+        "movement_note": "The bars compare grade-8 math for public-school students nationally in 2022 and 2024, two assessment years apart. NCES reports that the overall grade-8 average did not change significantly over that period, so grade 8 has not recovered from the pandemic decline. Hispanic students' average fell from 261 to 257, and NCES reports this decline as statistically significant. It reports no significant decline for the other groups shown: White students held at 284, Black students moved from 252 to 251, and Asian/Pacific Islander students from 304 to 305. The published 2024 gaps are 34 points between White and Black students and 27 points between White and Hispanic students. This panel has not tested whether either gap changed since 2022, so it makes no claim that a gap widened or narrowed. The lever, ESSER-funded high-dosage tutoring, was adopted state by state from 2021 at very different coverage and dosage. This national chart shows no tutoring coverage or dosage, so it cannot show whether scores moved where tutoring was delivered. Decision: state education agencies should examine grade-8 tutoring coverage, dosage and subgroup outcomes, starting with the Hispanic decline, before deciding where further recovery funds go.",
         "source_url": "https://www.ed.gov/"
       },
       "gap": {
@@ -208,7 +226,7 @@
         "panel_id": "overdose",
         "lever": "OTC naloxone (Narcan approved Mar 2023) + pharmacy dispensing scale-up",
         "status_badge": "Number moved",
-        "movement_note": "Overdose mortality rates across all reported racial and ethnic groups declined from 2023 to 2024, with the national total falling to 79384 deaths, but the drop was not uniform. American Indian/Alaska Native communities remained the highest-rate group in both years (65.0 in 2023, 51.6 in 2024), followed by Black (48.9, then 33.8) and White populations (33.1, then 24.7), while Native Hawaiian/Pacific Islander, Hispanic, and Asian groups tracked at consistently lower levels. This persistent gap means the overall decline masks a continuing, disproportionate burden on American Indian/Alaska Native and Black populations rather than an equal easing of risk. Note that American Indian/Alaska Native overdose death counts are widely understood to be undercounted due to racial misclassification on death certificates, so the true disparity is likely even larger than these figures show. The timing of naloxone expansion coincided with this downturn, but it occurred alongside major supply-side shifts (fentanyl market saturation and precursor-chemical changes) that can dwarf harm-reduction levers in top-line mortality; the data here detected the turn but does not establish that the program caused it. Any interpretation should treat the panel as evaluative surveillance, not causal proof, and should flag the widening disparity for equity review. Decision: Public health program leads should prioritize targeted resource allocation and improved death-certificate classification protocols for American Indian/Alaska Native and Black communities, while commissioning a supply-side-adjusted causal analysis before crediting harm-reduction levers for the observed decline.",
+        "movement_note": "Age-adjusted drug overdose death rates fell for every race and Hispanic-origin group shown between 2023 and 2024, and NCHS reports a decline for each. Total deaths fell to 79,384 in 2024. American Indian and Alaska Native people had the highest rate in both years (65.0, then 51.6 deaths per 100,000 standard population), followed by Black people (48.9, then 33.8) and White people (33.1, then 24.7); the racial groups are non-Hispanic. Whether the disparity widened depends on how it is measured. The AI/AN-White difference narrowed from 31.9 to 26.9 deaths per 100,000, but the rate ratio rose from 1.96 to 2.09. The Black-White gap narrowed on both measures: the difference fell to 9.1 from 15.8, and the ratio fell to 1.37 from 1.48. AI/AN deaths are undercounted because of racial misclassification on death certificates; NCHS estimates AI/AN death rates are understated by about 34 percent, so the true AI/AN rate is likely higher than shown. Over-the-counter naloxone arrived in the same period as large supply-side shifts in the drug market, which can outweigh harm-reduction levers in national mortality. The data detected the turn but does not establish what caused it. Decision: CDC and state health departments should run an equity review that reports both absolute rate differences and rate ratios, and commission a supply-adjusted analysis before crediting any program for the decline.",
         "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-over-counter-naloxone-nasal-spray"
       },
       "gap": {
@@ -237,9 +255,9 @@
       },
       "lever": {
         "panel_id": "readmissions",
-        "lever": "HRRP penalty on excess 30-day readmissions (ACA section 1886(q); penalties began FY2013, capped at 3% of base DRG payments, 6 conditions)",
+        "lever": "HRRP penalty on excess 30-day readmissions (Social Security Act section 1886(q), added by ACA section 3025; penalties began FY2013 at a 1% cap on 3 conditions, later 3% and 6 conditions)",
         "status_badge": "Number moved",
-        "movement_note": "The bars pair 2010, when the ACA created the Hospital Readmissions Reduction Program (Social Security Act section 1886(q)), against 2016: raw, unadjusted 30-day readmissions across all Medicare fee-for-service discharges fell from 16.7 percent to 15.6 percent. Read the concentration, not the top line - readmissions for the penalized conditions dropped 13.2 percent against 4.5 percent for conditions the program does not cover (a 2.4 versus 0.7 percentage-point gap), the sign that the lever, not a background trend, moved the number. MedPAC tested the obvious dodge, hospitals shifting patients into observation stays and ED visits, and found near-identical growth for covered and non-covered conditions, so the drop was not mostly relabeling. Two honest limits: on a risk-adjusted basis heart failure readmissions fall further, 23.9 to 20.5 percent, but part of that reflects hospitals coding more diagnoses after the secondary-diagnosis fields expanded from 9 to 24 in 2011 - a measure that improves partly because it got easier to satisfy is a Goodhart risk, so the raw rates are the conservative read - and the raw decline stalled after 2014. On mortality MedPAC found no adverse effect: risk-adjusted mortality fell across every condition studied. Decision: the penalty moved the targeted number, so hold the incentive where it works while shifting oversight toward the coding drift and the post-2014 plateau, and weigh MedPAC's recommendation to fold HRRP into a broader hospital value program.",
+        "movement_note": "The bars pair 2010, when the ACA added the Hospital Readmissions Reduction Program to the Social Security Act (section 1886(q)), against 2016. Raw, unadjusted 30-day readmissions across all Medicare fee-for-service discharges fell from 16.7 percent to 15.6 percent. The stronger evidence is the concentration. Readmissions for the penalized conditions fell 13.2 percent against 4.5 percent for conditions the program does not cover, which is 2.4 versus 0.7 percentage points. That pattern is consistent with an effect of the targeted incentive beyond the overall decline. MedPAC checked whether hospitals shifted patients into observation stays and emergency visits, and found similar growth for covered and non-covered conditions. On a risk-adjusted basis, heart failure readmissions fell further, from 23.9 percent in 2010 to 20.5 percent in 2017. Part of that reflects hospitals coding more diagnoses after Medicare claims allowed more diagnosis fields in 2011. A measure that improves partly because it became easier to satisfy is a Goodhart risk, so the raw rates are the conservative read. The raw decline also stalled after 2014. MedPAC's analysis did not identify an adverse mortality signal, which is an absence of detected harm and not proof that none occurred. Decision: CMS should keep the incentive under review, direct oversight to coding drift and the post-2014 plateau, and weigh MedPAC's recommendation to fold HRRP into a broader hospital value program.",
         "source_url": "https://www.medpac.gov/wp-content/uploads/import_data/scrape_files/docs/default-source/reports/jun18_ch1_medpacreport_appendix_rev_nov2019_sec.pdf"
       },
       "gap": {
@@ -284,7 +302,7 @@
         "panel_id": "scorecard",
         "lever": "College Scorecard publishes median earnings by specific major at specific school (field-of-study API)",
         "status_badge": "The data is the decision",
-        "movement_note": "Pulled from the College Scorecard field-of-study API - Computer Science bachelor's, median earnings four years after completion, Title IV federal-aid recipients only. These six schools are a hand-picked illustration, not a representative sample, so read the spread as a contrast, not the distribution. For the same credential in the same field, Carnegie Mellon reports 268,121 and MIT 225,141 at the top against CUNY York 73,044 and Fayetteville State 36,164 at the bottom - a five- to sevenfold range that widens further at longer horizons. Three caveats travel with it. First, at the regionals the completer counts are thin enough that horizons run non-monotonic (Fayetteville reads 50,940 at one year but 36,164 at four), so the medians are noisy. Second, the same federal source answers differently by door - the field-of-study API returns no CS figure for Brown, whose single-year cohort is below the privacy threshold, while the public web tool shows about 214,000 by pooling two award years - so the grain of the query decides whether a number exists at all. Third, the cross-school gap blends the school's effect with selection (who it admitted), so it is not a clean read on what the degree itself causes. Decision: the signal is real enough to steer program-level accountability and student guidance, but only if the grain - school x CIP x horizon x aid-subgroup - travels with it, because a single headline ('CS pays 250k') strips the frame that makes it true. Whether publishing earnings actually changes behavior is separately unsettled - studies find only small, advantage-concentrated sorting.",
+        "movement_note": "These figures come from the College Scorecard field-of-study API: computer science bachelor's degrees, median earnings four years after completion, Title IV federal-aid recipients only. The six schools are a hand-picked illustration, not a representative sample. Carnegie Mellon reports 268,121 and MIT 225,141, against CUNY York 73,044 and Fayetteville State 36,164, about a 7.4-fold range for the same credential in the same field. One school's earnings can differ by horizon in either direction: Fayetteville reads 50,940 at one year but 36,164 at four. Small completer counts can produce this, and so can differences in cohort composition, in who is employed, and in economic conditions; the data cannot say which. The grain of the query also decides whether a number exists at all: the field-of-study API returns no CS figure for Brown, while the public web tool shows about 214,000. The cross-school gap blends what the school adds with selection, meaning who it admitted, so it is not a clean read on what the degree causes. Decision: students, advisors and researchers can use these figures for guidance and to flag programs for closer study, keeping the grain (school, field, horizon, aid subgroup) attached; program accountability would need adjustment for who enrolls.",
         "source_url": "https://papers.ssrn.com/abstract=2768157"
       },
       "gap": {
@@ -317,7 +335,7 @@
         "panel_id": "slds",
         "lever": "Virginia's Longitudinal Data System links records across five state agencies (K-12, higher ed, employment, community colleges, IT) to measure post-completion wages",
         "status_badge": "Built to decide, access-limited",
-        "movement_note": "Virginia's SCHEV report links K-12, higher-ed, and employment records to publish post-completion wages: median annual wage five years out for 2017-18 graduates, measured on 2023 Unemployment-Insurance records (nominal). At the credential median the premium is smaller than the folk model assumes: a four-year bachelor's earns 65,249, an applied-science (AAS) associate 58,393, and a transfer associate 49,444, so 'higher credential = higher pay' holds on average but only barely, and the distributions overlap heavily, so at these medians a strong applied-science associate can out-earn a weaker bachelor's, and credential tier alone is a poor predictor of individual pay. Two caveats travel with every wage here: it is UI-covered, in-state employment only (out-of-state, federal, military, self-employed, and gig work are invisible), and not every graduate has a reported wage, and match rates differ by credential, so the medians describe differently-selected subpopulations. SCHEV itself warns against ranking programs on these wages without adjusting for family wealth, residency, and demographics. Decision: fund and advise by field-and-region outcome rather than credential tier, and open the record-level data (today locked behind data-sharing agreements) so families and funders can interrogate the aggregate instead of trusting it.",
+        "movement_note": "SCHEV publishes post-completion wages from records linked through Virginia's Longitudinal Data System: the median annual wage five years out for 2017-18 graduates, measured on 2023 Unemployment Insurance records. The four-year bachelor's median is 65,249, the applied-science (AAS) associate median 58,393, and the transfer associate median 49,444. The bachelor's median is about 11.7 percent above the AAS median and about 32 percent above the transfer-associate median. Medians alone do not show how much the wage distributions overlap; that needs percentile data. Each wage covers UI-covered, in-state employment only, so out-of-state, federal, military, self-employed and gig work are invisible. Match rates differ by credential (40, 64 and 55 percent of graduates have a reported wage), so the medians describe differently-selected subpopulations. SCHEV cautions against using short-term wages to judge the quality of individual institutions, because region, cost of living, employer mix and personal choices also shape pay. The linked records that could answer finer questions sit behind data-sharing agreements, which protect sensitive individual records, so access is limited by design. Decision: funders and advisors should look at outcomes by field, credential and region rather than credential tier alone, and SCHEV and the VLDS partner agencies should widen access through privacy-preserving disaggregated reporting and governed research access, with coverage and match rates reported alongside earnings.",
         "source_url": "https://research.schev.edu"
       },
       "gap": {
@@ -351,6 +369,14 @@
       "url": "https://www.cdc.gov/nchs/data/hestat/maternal-mortality/2022/maternal-mortality-rates-2022.htm",
       "table_ref": "NCHS Health E-Stat 2022 (May 2024)",
       "release_date": "2024-05-01"
+    },
+    {
+      "source_id": "cdc_mat_2024",
+      "title": "Maternal Mortality Rates in the United States, 2024",
+      "publisher": "CDC/NCHS Health E-Stat",
+      "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm",
+      "table_ref": "NCHS Health E-Stat 113. 2023-2024 changes not significant for any group (overall, Black, White, Hispanic, Asian).",
+      "release_date": "2026-03-04"
     },
     {
       "source_id": "cdc_od",
@@ -418,11 +444,11 @@
     },
     {
       "source_id": "nces_naep",
-      "title": "NAEP Mathematics Grade 8 by race/ethnicity",
-      "publisher": "NCES Digest of Education Statistics",
-      "url": "https://nces.ed.gov/programs/digest/",
-      "table_ref": "Digest table 222.70",
-      "release_date": "2023-01-01"
+      "title": "NAEP 2024 Mathematics, Grade 8, Nation (public): average scores and gaps by race/ethnicity",
+      "publisher": "NCES, The Nation's Report Card",
+      "url": "https://nces.ed.gov/nationsreportcard/subject/publications/stt2024/pdf/2024219NP8.pdf",
+      "table_ref": "2024 Mathematics Snapshot Report, Nation (public), grade 8 (NCES 2024-219). Published gaps from unrounded scores: White-Black 34, White-Hispanic 27. 2022 values to re-verify in NAEP Data Explorer.",
+      "release_date": "2025-01-29"
     },
     {
       "source_id": "scorecard_api",

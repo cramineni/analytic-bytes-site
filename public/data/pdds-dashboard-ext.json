@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-20T19:47:17",
+  "generated_at": "2026-12-17T21:02:06",
   "track": "extension",
   "round": "anchor-only",
   "note": "Extension track: messy survey and heterogeneous administrative panels. FIELD_NOTE_gates_for_messy_data.md documents how the governance gates were revised to admit these panels without weakening what the gates require. Every panel declares a data_class (survey | administrative) and a lever_type (point | continuous), which together decide which gates apply to it.",
@@ -37,12 +37,19 @@
             "provenance": "record-derived"
           }
         ],
+        "2025": [
+          {
+            "group": "New Jersey",
+            "value": 14.4,
+            "provenance": "record-derived"
+          }
+        ],
         "2020": [
           {
             "group": "New Jersey",
             "value": null,
             "cell_state": "missing",
-            "note": "2019-20 statewide rate not reported by NJDOE (spring-2020 school closures). Held blank as a series break rather than interpolated across."
+            "note": "No 2019-20 statewide rate: NJDOE omitted chronic absenteeism from the 2019-20 reports under a federal waiver. Held blank as a series break rather than interpolated across."
           }
         ],
         "2021": [
@@ -50,7 +57,7 @@
             "group": "New Jersey",
             "value": null,
             "cell_state": "missing",
-            "note": "2020-21 statewide rate omitted from the NJDOE trend (remote/hybrid instruction makes it non-comparable)."
+            "note": "NJDOE published 2020-21 rates with a comparability caution (remote/hybrid instruction). Held blank here as non-comparable."
           }
         ]
       },
@@ -58,7 +65,7 @@
         "panel_id": "absenteeism",
         "lever": "ESSA School Quality accountability + NJDOE statewide attendance guidance and corrective-action requirement",
         "status_badge": "ongoing",
-        "movement_note": "Chronic absenteeism in New Jersey moved from 10.6 percent in 2019 to 18.1 percent in 2022, then fell to 16.6 percent in 2023 and 14.9 percent in 2024. This is a continuous, administrative lever: ESSA accountability funding has attached for years with no single enactment date, so the series should be read as an ongoing trend rather than a before/after snapshot. Remember that chronic absenteeism is a measure, not a direct observation of behavior \u2014 its rate can shift through changes in definition, coding practice, or enrollment counts, independent of whether students are actually attending more or less. The 2024 figure sits well above the 10 percent corrective-action trigger set by N.J.S.A. 18A:38-25.1, meaning a wide share of districts remain in scope for state-mandated plans even as the rate has fallen from its 2022 peak. The decline from 18.1 to 14.9 percent could reflect fewer absences, definitional or coding changes, or both; the data cannot say which, and no causal claim about any specific program is supported here. Track the four-year run rather than any single year, and confirm whether local definitional or coding shifts moved with the statewide trend before drawing conclusions about magnitude. Decision: the state chronic-absenteeism review board should keep New Jersey districts above the 10 percent trigger under active corrective-action monitoring and request a definition/coding audit alongside the 2025 data pull.",
+        "movement_note": "New Jersey's statewide chronic absenteeism rate was 10.6 percent in 2019, rose to 18.1 percent in 2022, and then fell each year to 16.6, 14.9 and 14.4 percent in 2025, with each year marking the spring of its school year. The 2020 value is blank because NJDOE published no rates for that school year under a federal waiver, and the 2021 value is held out because NJDOE flagged that year's rates as not comparable. Chronic absenteeism is a measure, not a direct count of behavior: the rate could shift through changes in definition, coding or enrollment practice as well as through attendance, and the data cannot separate these. This is a continuous lever with no single enactment date, so the series reads as a trend. Under N.J.S.A. 18A:38-25.1, any individual school where 10 percent or more of students are chronically absent must develop a corrective action plan. The statewide rate does not show how many schools meet that threshold. Decision: schools at or above the 10 percent threshold should keep their corrective action plans current with their boards of education, and NJDOE and district administrators should verify that the reporting definition stayed consistent across these years.",
         "source_url": "https://www.nj.gov/education/safety/sandp/attendance/docs/ReportingStudentAttendanceandDeterminingChronicAbsenteeismRates.pdf",
         "data_class": "administrative",
         "lever_type": "continuous"
@@ -148,7 +155,7 @@
         "panel_id": "nsch",
         "lever": "Title V Maternal and Child Health Services Block Grant (state child-health plans)",
         "status_badge": "ongoing",
-        "movement_note": "Across the 2022-2023 National Survey of Children's Health, the share of children ages 6 to 17 who meet all three flourishing items nationally is 60.4 percent (confidence interval 59.6 to 61.1). This is a caregiver-reported survey estimate: a parent or guardian answers on the child's behalf, so the number reflects how caregivers read and report these items, not a direct observation of the child. The states shown here are a disclosed illustration, not a leaderboard: they show how to read a caregiver-reported estimate against its confidence interval, not who flourishes most. Illinois at 66.4 percent (62.9 to 69.7) sits clear of the national figure and Montana at 53.9 percent (49.6 to 58.1) sits below it, while New Jersey at 64.5 percent, Texas at 61.9 percent, and Michigan at 58.1 percent all carry confidence intervals that overlap the national interval. As a statistical matter those three are not distinguishable from the nation, which is why the intervals are shown rather than the bare percentages, and no state here should be read as ranked against another. Two comparability cautions bound any trend reading: the NSCH was redesigned in 2016, so estimates are not comparable to earlier survey years, and item wording and administration have drifted enough since then that any across-year comparison needs a documented crosswalk rather than a straight subtraction. Coverage is also partial: household response rates run near 39.1 percent and 35.8 percent in recent waves, so nonresponse, not only sampling, shapes who is represented. On the lever: flourishing is measured by the NSCH but is not itself a Title V National Performance Measure, so the Title V Block Grant is the adjacent standing program, not a control set to it; it is a continuous lever with no enactment date, and movement should read as a trend, not a before/after snapshot. Decision: present the national estimate alongside a disclosed illustrative set of states, always show the confidence intervals, describe overlapping states as not distinguishable, and make no ranking or program-attribution claim. A community dashboard for thriving cannot be built from the best national flourishing instrument in the country, because that instrument reports at state grain and communities decide at sub-county grain.",
+        "movement_note": "Across the 2022-2023 National Survey of Children's Health, 60.4 percent of children ages 6 to 17 meet all three flourishing items nationally (confidence interval 59.6 to 61.1). This is a caregiver-reported survey estimate: a parent or guardian answers on the child's behalf, so it reflects how caregivers read and report these items. The states are a disclosed illustration, not a ranking. Illinois at 66.4 percent (62.9 to 69.7) and Montana at 53.9 percent (49.6 to 58.1) have intervals that do not overlap the national interval. By this panel's own check, not a published test, that indicates a statistically significant difference from the nation, because non-overlap is the conservative direction. New Jersey at 64.5 percent, Texas at 61.9 percent and Michigan at 58.1 percent have intervals that overlap the national one. Overlap alone does not show that two estimates are indistinguishable. That needs a formal contrast that also accounts for each state being part of the national estimate, and this panel has not run one, so it makes no claim about those three states either way. The NSCH was redesigned in 2016, so estimates are not comparable with earlier years. Overall weighted response rates were 39.1 percent and 35.8 percent in the two survey years, so nonresponse as well as sampling shapes who is represented. Title V is the adjacent standing program. Flourishing is one of its National Outcome Measures but not a National Performance Measure, so states do not set program targets to it and movement cannot be credited to the program. It is a continuous program with no single enactment date, so any movement reads as a trend. Decision: show the national estimate and the illustrative states with their confidence intervals, test any state-to-nation difference formally before describing it, and make no ranking or program claim. The instrument reports at state grain, so it cannot directly support the sub-county decisions communities make.",
         "source_url": "https://mchb.hrsa.gov/programs-impact/title-v-maternal-child-health-services-block-grant-program",
         "data_class": "survey",
         "lever_type": "continuous"
@@ -242,7 +249,7 @@
         "panel_id": "yrbss",
         "lever": "CDC Division of Adolescent and School Health (DASH) What Works in Schools program",
         "status_badge": "ongoing",
-        "movement_note": "Among U.S. high school students in 2025, 33 percent reported persistent feelings of sadness or hopelessness, 23 percent reported poor mental health, 14 percent had seriously considered attempting suicide, and 6 percent had attempted suicide. In 2023 the four figures were 40, 29, 20 and 9 percent, and CDC reports each 2023-to-2025 change as a statistically significant decrease. Both cycles were administered on tablets (2025 also offered a web version to absent or late students), so the comparison does not cross a change in survey mode. The figures are shown at the whole-percent grain of CDC's 2023-to-2025 comparison table. These are student self-report figures, not observed behavior. Over 2015 to 2025, CDC's trend analysis finds that persistent sadness or hopelessness worsened, and finds no linear trend for seriously considering or attempting suicide. Sadness had already fallen from 42 percent in 2021 to 40 percent in 2023. It was the only one of these indicators CDC reported as changing across those two cycles, which spanned its 2023 change from paper booklets to tablets. The 2025 questionnaire still asks about school connectedness and parental monitoring. CDC's 2025 Youth Health in Focus report and tables and its 2025 MMWR supplement publish no estimate or 2023-to-2025 comparison for either. CDC's 2023 analysis found that students who reported high school connectedness had lower risk on every mental health and suicide-risk indicator. That is an association within one year, not evidence that connectedness causes the difference. The 2025 survey rests on 10,710 usable questionnaires at an overall response rate of 30.6 percent, the lowest in the survey's history. Its sampling frame is enrolled high-school students, so youth who have disconnected from school sit outside it. The adjacent federal lever, CDC's What Works in Schools program, is continuous with no single enactment date, so movement reads as a trend across cycles, not a before-and-after attributable to the program. Decision: a school mental-health program can read the 2023-to-2025 decline as a change CDC itself tested, set against a decade in which sadness rose overall, but it cannot yet read whether protection is rising or falling.",
+        "movement_note": "Among U.S. high school students in 2025, 33 percent reported persistent feelings of sadness or hopelessness, 23 percent reported poor mental health, 14 percent had seriously considered attempting suicide, and 6 percent had attempted suicide. In 2023 the figures were 40, 29, 20 and 9 percent, and CDC reports each 2023-to-2025 change as a statistically significant decrease. The figures are shown at the whole-percent grain of CDC's comparison table. Both cycles used tablets, with a web version offered to absent students in each. These are student self-report figures, not observed behavior. Over 2015 to 2025, CDC's trend analysis finds that persistent sadness or hopelessness worsened, and finds no linear trend for seriously considering or attempting suicide. The 2025 survey rests on 10,710 usable questionnaires at an overall response rate of 30.6 percent, the lowest in the survey's history. Survey weights adjust for some nonresponse but may not remove all nonresponse bias. The sampling frame is enrolled high-school students, so youth who have left school sit outside it. The 2025 questionnaire still asks about school connectedness and parental monitoring, and the 2025 data are publicly available, but CDC's 2025 reports publish no estimate or 2023-to-2025 comparison for either. In 2023, students who reported high school connectedness had lower risk on every indicator; that is an association within one year, not evidence of cause. CDC's What Works in Schools program is the adjacent federal lever and is continuous, so movement reads as a trend across cycles rather than a before-and-after attributable to it. Decision: school mental-health program leaders can recognize the statistically significant 2023-to-2025 improvement in reported outcomes, while commissioning analyses of protective factors, subgroup trends and survey coverage before reading it as evidence of stronger prevention or program effect.",
         "source_url": "https://www.cdc.gov/healthy-youth/what-works-in-schools/program-impact.html",
         "data_class": "survey",
         "lever_type": "continuous"
@@ -275,6 +282,14 @@
       "url": "https://www.nj.gov/education/sboe/meetings/agenda/2025/April/public/4_2023-2024_School_Performance_Reports_and_Graduation_Data.pdf",
       "table_ref": "Chronic Absenteeism Rates (statewide trend chart)",
       "release_date": "2025-04-02"
+    },
+    {
+      "source_id": "njdoe_spr_2025",
+      "title": "2024-2025 School Performance Reports and Graduation Data (State Board presentation)",
+      "publisher": "New Jersey Department of Education",
+      "url": "https://www.nj.gov/education/sboe/meetings/agenda/2026/May/public/4_2024_25_School_Performance_Reports_Graduation_Data.pdf",
+      "table_ref": "Statewide chronic absenteeism rate 2024-25: 14.4%. Release month May 2026; exact day to confirm.",
+      "release_date": "2026-05-01"
     },
     {
       "source_id": "nsch_drc_flourishing_2022_2023",
